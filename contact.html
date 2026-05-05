@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - Sports Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-icon">⚽</span>
+                <span class="logo-text">Sports Club</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Trang chủ</a></li>
+                    <li><a href="sports.html" class="nav-link">Môn thể thao</a></li>
+                    <li><a href="index.html#schedule" class="nav-link">Lịch tập</a></li>
+                    <li><a href="contact.html" class="nav-link active">Liên hệ</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Menu">☰</button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Liên Hệ Với Chúng Tôi</h1>
+            <p>Hãy điền thông tin để chúng tôi có thể tư vấn và hỗ trợ bạn</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container contact-grid">
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <h2>Thông tin liên hệ</h2>
+                <div class="info-item">
+                    <span class="info-icon">📍</span>
+                    <div>
+                        <h3>Địa chỉ</h3>
+                        <p>123 Đường Nguyễn Văn A, Quận 1, TP.HCM</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">📞</span>
+                    <div>
+                        <h3>Điện thoại</h3>
+                        <p>0123 456 789</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">✉️</span>
+                    <div>
+                        <h3>Email</h3>
+                        <p>info@sportsclub.edu.vn</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">🕒</span>
+                    <div>
+                        <h3>Giờ làm việc</h3>
+                        <p>Thứ 2 - Chủ nhật: 6:00 - 21:00</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper">
+                <h2>Đăng ký tư vấn</h2>
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="fullname">Họ và tên *</label>
+                        <input type="text" id="fullname" name="fullname" required placeholder="Nguyễn Văn A">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="example@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Số điện thoại *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="0123 456 789">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sport">Môn thể thao quan tâm *</label>
+                        <select id="sport" name="sport" required>
+                            <option value="">-- Chọn môn thể thao --</option>
+                            <option value="football">Bóng đá</option>
+                            <option value="basketball">Bóng rổ</option>
+                            <option value="badminton">Cầu lông</option>
+                            <option value="swimming">Bơi lội</option>
+                            <option value="martial-arts">Võ thuật</option>
+                            <option value="athletics">Điền kinh</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Tin nhắn</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Nhập tin nhắn của bạn..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Gửi đăng ký</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-section">
+                <h3>Sports Club</h3>
+                <p>CLB thể thao học đường hàng đầu, đồng hành cùng học sinh phát triển toàn diện.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liên hệ</h3>
+                <p>📍 123 Đường Nguyễn Văn A, Quận 1, TP.HCM</p>
+                <p>📞 0123 456 789</p>
+                <p>✉️ info@sportsclub.edu.vn</p>
+            </div>
+            <div class="footer-section">
+                <h3>Theo dõi chúng tôi</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">YouTube</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sports Club. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
